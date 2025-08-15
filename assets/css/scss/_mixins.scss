@@ -1,0 +1,16 @@
+@mixin wrap {
+  width: $wrap;
+  margin-inline: auto;
+}
+@mixin card {
+  background: $surface;
+  border: 1px solid $border;
+  border-radius: $radius;
+  overflow: hidden;
+  box-shadow: $shadow;
+}
+@mixin grid($cols) {
+  display: grid;
+  grid-template-columns: repeat($cols, minmax(0, 1fr));
+  gap: 1rem;
+}
